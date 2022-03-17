@@ -23,10 +23,13 @@ Only the number of the last used joke_<index>-file within the current subfolder.
 
 # Data-Files
 Content of the Web-Info File info:
+
 JSON-Encoded file in that in such a format:
+
 {"param": {"url": "https://www.sms.at/smartzone/sms-sprueche/blondinenwitze-59/", "type": "joke", "crawler": "smsat", "workdir": "C:/temp/GermanFunDB/Temp"}, "timestamp": "2022-01-31 21:35:46.226460"}
 
 * all parameters in the param-structure are the parameters passed to the extractor for that source.
 * the parameter timestamp stores the timestamp when the extraction for that source have been started
+
 
 
