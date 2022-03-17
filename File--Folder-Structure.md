@@ -1,5 +1,6 @@
 Starting from a given basefolder the folowing files and subfolders are found:
 
+# Folder-Layout
 basefolder:
 * source-index-file webidx
 * subfolders web_<index> for each source, index starts by 0
@@ -13,9 +14,19 @@ Content of the jokes subfolder:
 * for each joke a file named joke_<index>, index starts by 0
 
 
-
+# Index-Files
 Content of the webidx-file:
 Only the number of the last used web_<index>-subfolder. If the file does not exist, the database has no sources attached (or is no FunDB Database)
 
 Content of the jokeidx-file:
 Only the number of the last used joke_<index>-file within the current subfolder. IF the file does not exist, the current subfolder (typically web_<index>/jokes) has no stored jokes.
+
+# Data-Files
+Content of the Web-Info File info:
+JSON-Encoded file in that in such a format:
+{"param": {"url": "https://www.sms.at/smartzone/sms-sprueche/blondinenwitze-59/", "type": "joke", "crawler": "smsat", "workdir": "C:/temp/GermanFunDB/Temp"}, "timestamp": "2022-01-31 21:35:46.226460"}
+
+* all parameters in the param-structure are the parameters passed to the extractor for that source.
+* the parameter timestamp stores the timestamp when the extraction for that source have been started
+
+
